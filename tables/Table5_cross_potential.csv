@@ -1,0 +1,21 @@
+quantity,rate_K_per_ps,sun_et_al,jang_et_al,transfers
+Tg (K),10,599 ± 5,579 ± 5,direction
+Tg (K),1,596 ± 1,553 ± 1,direction
+Tensile peak stress (GPa),10,0.978 ± 0.066,0.830 ± 0.024,direction
+Tensile peak stress (GPa),1,1.270 ± 0.004,0.987 (n=1),direction
+Compressive peak stress (GPa),10,1.120 ± 0.057,0.957 ± 0.016,direction
+Compressive peak stress (GPa),1,1.449 ± 0.015,1.176 (n=1),direction
+Tensile modulus (GPa),10,24.2 ± 2.5,22.4 ± 0.5,direction
+Tensile modulus (GPa),1,30.4 ± 0.4,25.9 (n=1),direction
+Compression/tension peak-stress ratio,10,1.146 ± 0.019,1.154 ± 0.052,yes
+"Full <0,0,12,0>, all atoms (%)",10,0.71 ± 0.06,8.05 ± 0.03,no
+"Full <0,0,12,0>, all atoms (%)",1,0.64 ± 0.02,10.18 ± 0.08,no
+"Full <0,0,12,0> around Mg / Zn (%)",1,0.67 / 0.63,5.43 / 21.69,no
+Icosahedral-like family around Mg / Zn (%),1,17.8 / 9.6,31.8 / 38.0,no
+alpha(Zn-Ca),1,-1.15 ± 0.01,-0.32 ± 0.01,sign only
+alpha(Zn-Zn),1,+0.27 ± 0.00,+0.24 ± 0.00,yes
+alpha(Mg-Ca) / alpha(Mg-Zn),1,+0.14 / +0.12,-0.05 / -0.01,no
+"Local strain per Ca neighbour, tension (%)",1,-8.1 ± 0.5,-10.7 ± 0.5,yes
+"Local strain per Ca neighbour, compression (%)",1,-7.2 ± 0.5,-10.1 ± 0.4,yes
+Icosahedral coefficient on local strain,1,-0.04 ± 0.08,-0.33 ± 0.02,no
+"Icosahedral coefficient, Ca neighbours controlled",1,-0.01 ± 0.07,-0.28 ± 0.02,no

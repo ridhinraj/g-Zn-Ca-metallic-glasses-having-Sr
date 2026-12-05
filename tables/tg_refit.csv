@@ -1,0 +1,64 @@
+run,x,R,seed,n_logs,Tg,path,how,n_glass,n_liq,Tmin,Tmax,n,note
+x0_R1_s1,0,1,1,1,598.3289795171938,qlogs_raw/tg_rerun/runs/x0_R1_s1/quench.log,raw,10.0,20.0,307.67834,1403.7186,111.0,
+x0_R1_s2,0,1,2,1,593.8387524237493,qlogs_raw/tg_rerun/runs/x0_R1_s2/quench.log,raw,10.0,21.0,307.45185,1409.6661,111.0,
+x0_R1_s3,0,1,3,4,604.5755276595751,qlogs_raw/for calcualtion/Run/x0_R1_s3/quench.log,raw,10.0,20.0,308.24362,1400.9517,111.0,
+x0_R2_s1,0,2,1,3,594.0829884915088,qlogs_raw/bench/run_x0_s1/runs/x0_R2_s1/quench.log,raw,100.0,200.0,300.28057,1409.8377,1101.0,
+x0_R2_s2,0,2,2,1,596.4218327304285,qlogs_raw/tg_rerun/runs/x0_R2_s2/quench.log,raw,99.0,197.0,298.88152,1411.9394,1101.0,
+x0_R2_s3,0,2,3,4,595.0889099723199,qlogs_raw/for calcualtion/Run/x0_R2_s3/quench.log,raw,99.0,203.0,299.94688,1410.9281,1101.0,
+x0_R3_s1,0,3,1,0,,,,,,,,,no usable table
+x0_R3_s2,0,3,2,0,,,,,,,,,no usable table
+x0_R3_s3,0,3,3,0,,,,,,,,,no usable table
+x1_R1_s1,1,1,1,1,615.8436308513105,qlogs_raw/tg_rerun/runs/x1_R1_s1/quench.log,raw,10.0,20.0,305.31414,1399.0343,111.0,
+x1_R1_s2,1,1,2,1,595.7387300971375,qlogs_raw/tg_rerun/runs/x1_R1_s2/quench.log,raw,10.0,20.0,307.24861,1407.6872,111.0,
+x1_R1_s3,1,1,3,4,597.1413878215012,qlogs_raw/for calcualtion/Run/x1_R1_s3/quench.log,raw,10.0,20.0,306.9716,1401.9179,111.0,
+x1_R2_s1,1,2,1,3,596.9001750684728,qlogs_raw/tg_rerun/runs/x1_R2_s1/quench.log,raw,100.0,203.0,300.44996,1400.7703,1101.0,
+x1_R2_s2,1,2,2,0,,,,,,,,,no usable table
+x1_R2_s3,1,2,3,4,594.722383736442,qlogs_raw/for calcualtion/Run/x1_R2_s3/quench.log,raw,100.0,199.0,300.31762,1403.5138,1101.0,
+x1_R3_s1,1,3,1,0,,,,,,,,,no usable table
+x1_R3_s2,1,3,2,0,,,,,,,,,no usable table
+x1_R3_s3,1,3,3,0,,,,,,,,,no usable table
+x2_R1_s1,2,1,1,1,610.5884338774578,qlogs_raw/tg_rerun/runs/x2_R1_s1/quench.log,raw,10.0,21.0,307.95242,1400.5986,111.0,
+x2_R1_s2,2,1,2,4,605.1158990101084,qlogs_raw/for calcualtion/Run/x2_R1_s2/quench.log,raw,10.0,20.0,307.2687,1405.2329,111.0,
+x2_R1_s3,2,1,3,4,609.0619711921821,qlogs_raw/for calcualtion/Run/x2_R1_s3/quench.log,raw,10.0,20.0,307.13756,1402.2373,111.0,
+x2_R2_s1,2,2,1,2,598.0926449731714,qlogs_raw/tg_rerun/runs/x2_R2_s1/quench.log,raw,101.0,201.0,300.32265,1405.4073,1101.0,
+x2_R2_s2,2,2,2,4,601.9406178656061,qlogs_raw/for calcualtion/Run/x2_R2_s2/quench.log,raw,99.0,199.0,299.47104,1407.1476,1101.0,
+x2_R2_s3,2,2,3,4,595.8679991830132,qlogs_raw/for calcualtion/Run/x2_R2_s3/quench.log,raw,100.0,199.0,299.99488,1403.2995,1101.0,
+x2_R3_s1,2,3,1,4,592.3104328429315,qlogs_raw/master_analysis/quench_x2_R3_s1.log,raw,997.0,1991.0,297.86438,1408.5589,11001.0,
+x2_R3_s2,2,3,2,4,,,,,,,,,no usable table
+x2_R3_s3,2,3,3,4,587.9659523648976,qlogs_raw/master_analysis/quench_x2_R3_s3.log,raw,1001.0,2014.0,299.13019,1403.3941,11001.0,
+x3_R1_s1,3,1,1,1,624.2140443876532,qlogs_raw/tg_rerun/runs/x3_R1_s1/quench.log,raw,10.0,20.0,305.7324,1403.551,111.0,
+x3_R1_s2,3,1,2,1,587.685067220247,qlogs_raw/tg_rerun/runs/x3_R1_s2/quench.log,raw,10.0,19.0,307.16732,1402.8569,111.0,
+x3_R1_s3,3,1,3,4,606.7946827903025,qlogs_raw/for calcualtion/Run/x3_R1_s3/quench.log,raw,10.0,20.0,305.85803,1404.9665,111.0,
+x3_R2_s1,3,2,1,0,,,,,,,,,no usable table
+x3_R2_s2,3,2,2,0,,,,,,,,,no usable table
+x3_R2_s3,3,2,3,4,604.938182326252,qlogs_raw/for calcualtion/Run/x3_R2_s3/quench.log,raw,100.0,201.0,300.73642,1407.7581,1101.0,
+x3_R3_s1,3,3,1,4,597.1223613080017,qlogs_raw/master_analysis/quench_x3_R3_s1.log,raw,989.0,1988.0,298.95564,1411.6665,11001.0,
+x3_R3_s2,3,3,2,4,593.7040635242113,qlogs_raw/master_analysis/quench_x3_R3_s2.log,raw,996.0,1993.0,299.33438,1414.6197,11001.0,
+x3_R3_s3,3,3,3,4,,,,,,,,,no usable table
+x4_R1_s1,4,1,1,4,604.7976470885873,qlogs_raw/for calcualtion/Run/x4_R1_s1/quench.log,raw,10.0,19.0,308.35764,1401.5487,111.0,
+x4_R1_s2,4,1,2,4,611.9232163203712,qlogs_raw/for calcualtion/Run/x4_R1_s2/quench.log,raw,10.0,21.0,307.54866,1396.8835,111.0,
+x4_R1_s3,4,1,3,2,598.0744666481347,qlogs_raw/runs/x4_R1_s3/quench.log,raw,10.0,20.0,305.90212,1403.6551,111.0,
+x4_R2_s1,4,2,1,0,,,,,,,,,no usable table
+x4_R2_s2,4,2,2,2,600.918195011848,qlogs_raw/runs/x4_R2_s2/quench.log,raw,100.0,201.0,300.27201,1402.4222,1101.0,
+x4_R2_s3,4,2,3,2,591.8324502983894,qlogs_raw/runs/x4_R2_s3/quench.log,raw,97.0,201.0,299.12548,1407.6395,1101.0,
+x4_R3_s1,4,3,1,4,583.7011651117607,qlogs_raw/master_analysis/quench_x4_R3_s1.log,raw,1001.0,1989.0,299.28523,1406.274,11001.0,
+x4_R3_s2,4,3,2,4,582.3952512767992,qlogs_raw/master_analysis/quench_x4_R3_s2.log,raw,1318.0,2658.0,298.3255,1142.9268,11001.0,
+x4_R3_s3,4,3,3,4,581.9242273089442,qlogs_raw/master_analysis/quench_x4_R3_s3.log,raw,989.0,1993.0,297.97615,1411.7135,11001.0,
+x5_R1_s1,5,1,1,4,616.2264639727816,qlogs_raw/for calcualtion/Run/x5_R1_s1/quench.log,raw,10.0,19.0,306.56148,1407.5151,111.0,
+x5_R1_s2,5,1,2,4,598.9947822941983,qlogs_raw/for calcualtion/Run/x5_R1_s2/quench.log,raw,10.0,20.0,307.69826,1397.8098,111.0,
+x5_R1_s3,5,1,3,4,603.8795635151961,qlogs_raw/for calcualtion/Run/x5_R1_s3/quench.log,raw,10.0,20.0,306.79213,1409.1259,111.0,
+x5_R2_s1,5,2,1,4,,,,,,,,,no usable table
+x5_R2_s2,5,2,2,4,595.4773483634898,qlogs_raw/for calcualtion/Run/x5_R2_s2/quench.log,raw,100.0,200.0,300.98926,1398.9929,1101.0,
+x5_R2_s3,5,2,3,4,598.6861334425702,qlogs_raw/for calcualtion/Run/x5_R2_s3/quench.log,raw,99.0,197.0,299.95461,1413.7139,1101.0,
+x5_R3_s1,5,3,1,4,584.2367586132957,qlogs_raw/master_analysis/quench_x5_R3_s1.log,raw,992.0,1987.0,297.96125,1414.6607,11001.0,
+x5_R3_s2,5,3,2,4,585.6487974967567,qlogs_raw/master_analysis/quench_x5_R3_s2.log,raw,998.0,1999.0,298.84445,1405.3819,11001.0,
+x5_R3_s3,5,3,3,4,585.4943468777972,qlogs_raw/master_analysis/quench_x5_R3_s3.log,raw,986.0,1993.0,298.84061,1419.4026,11001.0,
+x6_R1_s1,6,1,1,3,599.2276690873346,qlogs_raw/tg_rerun/runs/x6_R1_s1/quench.log,raw,10.0,19.0,308.01394,1401.7133,111.0,
+x6_R1_s2,6,1,2,3,615.9258831116491,qlogs_raw/tg_rerun/runs/x6_R1_s2/quench.log,raw,10.0,20.0,306.63433,1407.8838,111.0,
+x6_R1_s3,6,1,3,4,599.2235428397424,qlogs_raw/for calcualtion/Run/x6_R1_s3/quench.log,raw,10.0,20.0,306.7755,1398.9472,111.0,
+x6_R2_s1,6,2,1,4,602.1607142672738,qlogs_raw/for calcualtion/Run/x6_R2_s1/quench.log,raw,99.0,204.0,299.33381,1406.6266,1101.0,
+x6_R2_s2,6,2,2,4,604.0275062083834,qlogs_raw/for calcualtion/Run/x6_R2_s2/quench.log,raw,100.0,199.0,301.02738,1410.0689,1101.0,
+x6_R2_s3,6,2,3,4,602.7534871819942,qlogs_raw/for calcualtion/Run/x6_R2_s3/quench.log,raw,101.0,199.0,300.78281,1405.3206,1101.0,
+x6_R3_s1,6,3,1,4,595.20583194268,qlogs_raw/master_analysis/quench_x6_R3_s1.log,raw,993.0,1999.0,298.63927,1411.9568,11001.0,
+x6_R3_s2,6,3,2,4,594.7567603165852,qlogs_raw/master_analysis/quench_x6_R3_s2.log,raw,986.0,1999.0,298.31208,1417.5675,11001.0,
+x6_R3_s3,6,3,3,4,,,,,,,,,no usable table

@@ -1,0 +1,52 @@
+########################################################################
+# j03_relax.lmp -- 50 ps NPT + 50 ps NVT at 300 K, as scripts/03_relax_300K.lmp
+#   -var seed 1,2,3   -var rate 1,2
+# Writes : configs_jang/final_R${rate}_s${seed}.data
+#          configs_jang/for_mechanics/jang_R${rate}_s${seed}.data
+########################################################################
+
+variable rundir string runs_jang/R${rate}_s${seed}
+shell mkdir -p ${rundir}
+log ${rundir}/relax.log
+
+units       metal
+dimension   3
+boundary    p p p
+atom_style  atomic
+
+read_restart configs_jang/quench_R${rate}_s${seed}.restart
+
+pair_style  meam
+pair_coeff  * * potentials/library_jang.meam Ca Zn Mg potentials/CaZnMg.meam Mg Zn Ca
+neighbor    3.0 bin
+neigh_modify delay 0 every 1 check yes
+timestep    0.001
+
+variable T_final  equal 300.0
+variable P_target equal 0.0
+
+thermo          500
+thermo_style    custom step temp pe ke etotal press vol density lx ly lz
+
+fix relax_npt all npt temp ${T_final} ${T_final} 0.5 iso ${P_target} ${P_target} 1.0
+run             50000
+unfix relax_npt
+
+fix thermo_out all print 500 &
+    "$(step) $(temp) $(pe) $(ke) $(etotal) $(press) $(vol) $(density)" &
+    file ${rundir}/thermo_relax.csv screen no &
+    title "step temp pe ke etotal press vol density"
+
+dump sample_dump all custom 2000 ${rundir}/dump.sample.lammpstrj id type x y z
+dump_modify sample_dump sort id
+
+fix prod all nvt temp ${T_final} ${T_final} 0.5
+run             50000
+unfix prod
+undump sample_dump
+
+write_data configs_jang/final_R${rate}_s${seed}.data
+shell mkdir -p configs_jang/for_mechanics
+shell cp configs_jang/final_R${rate}_s${seed}.data configs_jang/for_mechanics/jang_R${rate}_s${seed}.data
+shell touch ${rundir}/DONE_RELAX
+print "=== JANG RELAX DONE seed=${seed} R${rate} ==="

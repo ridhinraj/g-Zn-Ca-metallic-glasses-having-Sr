@@ -1,0 +1,10 @@
+Quantity,10 K/ps,n (10 K/ps),1 K/ps,n (1 K/ps),0.1 K/ps,n (0.1 K/ps)
+Tensile peak stress (GPa),1.034 ± 0.072,21,1.305 ± 0.035,21,1.497 ± 0.043,21
+Compressive peak stress (GPa),1.192 ± 0.085,21,1.528 ± 0.055,21,1.792 ± 0.060,21
+Tensile modulus (GPa),26.4 ± 2.1,21,31.4 ± 1.2,21,33.6 ± 1.1,21
+Compressive modulus (GPa),29.2 ± 1.9,21,34.6 ± 1.0,21,37.6 ± 1.1,21
+Tensile flow stress (GPa),0.936 ± 0.035,21,0.999 ± 0.029,21,1.051 ± 0.028,21
+Compressive flow stress (GPa),1.082 ± 0.029,21,1.124 ± 0.033,21,1.158 ± 0.024,21
+Strain at tensile peak (%),8.09 ± 1.28,21,7.22 ± 0.65,21,7.16 ± 0.42,21
+Compression/tension peak ratio,1.153 ± 0.019,21,1.171 ± 0.023,21,1.197 ± 0.020,21
+Glass transition Tg (K),604.9 ± 9.1,21,598.4 ± 4.2,20,588.5 ± 6.1,14

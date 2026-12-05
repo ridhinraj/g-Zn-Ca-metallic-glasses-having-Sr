@@ -1,0 +1,52 @@
+########################################################################
+# j04_compression.lmp -- Compressive test at 310 K, 1e9 /s, to 20% strain.
+# Mirrors scripts/04s_compression.lmp exactly, including the per-atom virial
+# dump, with only the potential changed.
+#   -var seed 1,2,3   -var rate 1,2
+########################################################################
+
+variable        infile string configs_jang/for_mechanics/jang_R${rate}_s${seed}.data
+variable        outdir string runs_jang/mechanics/compression_jang_R${rate}_s${seed}
+shell           mkdir -p ${outdir}
+log             ${outdir}/compression.log
+
+units           metal
+dimension       3
+boundary        p p p
+atom_style      atomic
+
+read_data       ${infile}
+
+pair_style      meam
+pair_coeff      * * potentials/library_jang.meam Ca Zn Mg potentials/CaZnMg.meam Mg Zn Ca
+neighbor        3.0 bin
+neigh_modify    delay 0 every 1 check yes
+
+variable        T equal 310.0
+variable        srate equal -0.001
+variable        dt equal 0.001
+
+variable        tmp equal "lz"
+variable        L0 equal ${tmp}
+variable        strain equal "(v_L0 - lz)/v_L0"
+variable        stress_GPa equal "pzz * 1.0e-4"
+
+fix             1 all npt temp $T $T 0.1 x 0.0 0.0 1.0 y 0.0 0.0 1.0
+fix             2 all deform 1 z erate ${srate} units box remap x
+
+compute         pe all pe/atom
+compute         vir all stress/atom NULL virial
+
+thermo          1000
+thermo_style    custom step temp v_strain v_stress_GPa pxx pyy pzz lz
+
+print           "Strain Stress_GPa" file ${outdir}/compression_curve.txt
+fix             3 all print 100 "${strain} ${stress_GPa}" append ${outdir}/compression_curve.txt screen no
+
+dump            1 all custom 4000 ${outdir}/compression.dump id type x y z c_pe c_vir[1] c_vir[2] c_vir[3] c_vir[4] c_vir[5] c_vir[6]
+dump_modify     1 sort id
+
+timestep        ${dt}
+run             200000
+
+print           "=== JANG Compressive DONE seed=${seed} R${rate} ==="

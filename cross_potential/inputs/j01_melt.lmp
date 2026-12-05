@@ -1,0 +1,77 @@
+########################################################################
+# j01_melt.lmp -- cross-potential validation, Jang/Seol/Lee Mg-Zn-Ca
+#
+# Identical protocol to scripts/01_melt.lmp. The ONLY difference is the
+# pair_coeff line. Reads the Sr-free x0 glass, melts it at 1400 K so that
+# all memory of the Sun-potential structure is erased, and writes the
+# liquid that every Jang quench starts from.
+#
+#   -var seed   1, 2 or 3
+#
+# Reads  : configs_jang/start_s${seed}.data      (from j00_strip_type4.py)
+# Writes : configs_jang/melt_s${seed}.restart
+#          runs_jang/melt_s${seed}/melt.log
+########################################################################
+
+variable rundir string runs_jang/melt_s${seed}
+shell mkdir -p ${rundir}
+log ${rundir}/melt.log
+
+units       metal
+dimension   3
+boundary    p p p
+atom_style  atomic
+
+read_data   configs_jang/start_s${seed}.data
+
+# ---- potential: Jang, Seol & Lee, Calphad 67 (2019) 101674 -------------
+# CaZnMg.meam indexes 1=Ca 2=Zn 3=Mg, so the element list after the
+# LIBRARY file must read "Ca Zn Mg". The list after the PARAMETER file
+# maps LAMMPS atom types in order, and our data files are 1=Mg 2=Zn 3=Ca,
+# so that list must read "Mg Zn Ca". The two orderings are reverses of
+# each other. Getting this wrong does not raise an error -- it silently
+# simulates a different alloy.
+pair_style  meam
+pair_coeff  * * potentials/library_jang.meam Ca Zn Mg potentials/CaZnMg.meam Mg Zn Ca
+
+neighbor    3.0 bin        # wider skin: Jang re(Zn-Zn)=2.77 vs Sun 3.93,
+                           # so the Sun-built start has strained Zn pairs
+neigh_modify delay 0 every 1 check yes
+
+# Half timestep through the melt. The hot liquid is where atoms are lost
+# under this potential; 0.5 fs costs ~3 h per seed and removes the failure.
+# The quench and everything after run at the campaign's 1 fs.
+timestep    0.0005
+
+variable T_high   equal 1400.0
+variable P_target equal 0.0
+variable t_melt_ps equal 100
+variable steps_melt equal round(${t_melt_ps}/0.0005)
+variable seed_v   equal ${seed}*111+7
+
+min_style   cg
+minimize    1.0e-6 1.0e-8 5000 50000
+
+thermo          500
+thermo_style    custom step temp pe ke etotal press vol density lx ly lz
+
+# ---- bleed off the mismatch before any thermostat --------------------
+# The starting glass was equilibrated with a different potential. A short
+# displacement-limited NVE lets the worst local overlaps relax without
+# letting any atom accelerate out of the box.
+velocity    all create 300.0 ${seed_v} mom yes rot yes dist gaussian
+fix settle all nve/limit 0.05
+run             40000
+unfix settle
+
+fix ramp all npt temp 300.0 ${T_high} 0.5 iso ${P_target} ${P_target} 1.0
+run             100000
+unfix ramp
+
+fix hold all npt temp ${T_high} ${T_high} 0.5 iso ${P_target} ${P_target} 1.0
+run             ${steps_melt}
+unfix hold
+
+print "=== JANG MELT DONE seed=${seed}  T=${T_high} K  hold=${t_melt_ps} ps ==="
+write_restart   configs_jang/melt_s${seed}.restart
+write_data      configs_jang/melt_s${seed}.data

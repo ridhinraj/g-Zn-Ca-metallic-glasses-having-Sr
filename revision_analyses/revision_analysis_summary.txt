@@ -1,0 +1,19 @@
+revision analyses, 2026-12-05 (no cluster)
+SEED-BLOCKED REGRESSIONS (C(seed) fixed, rate fixed factor):
+  tensile peak   +0.0307 GPa/at.% CI[0.0141,0.0473] p=4.8e-4  (pooled: 0.0307[0.0129,0.0485])
+  compressive    +0.0463 CI[0.0247,0.0678] p=6.8e-5
+  tensile mod    +1.048 GPa/at.% CI[0.578,1.519]
+  compressive mod+1.078 CI[0.673,1.483]
+  Tg             +4.22 K/at.% CI[1.68,6.76] p=1.6e-3   (was quoted 4.7+/-1.4)
+  Sr x rate interaction: all NS (p 0.09-0.86)
+RESUME BUG (exclude x3R3s3,x4R3s2,x5R2s1): slopes change <2%, CIs ~unchanged -> immaterial to pooled results
+NEIGHBOUR REGRESSION (standardized, ico flag included):
+  at 20%:  Sr -0.257, Ca -0.164, ico -0.025  (Sr-bearing)
+  at peak: Sr -0.212, Ca -0.110, ico -0.094  -> robust to strain definition
+  Sr0 ico: +0.011 (20%), -0.047 (peak)
+PERMUTATION NULL (300 perms, Sr2.07 tensile): nSr z=-30.8, nCa z=-12.1 (p<0.004); ico z=-1.8 p=0.086 (NS)
+STRICT FULL-ICO SLOPE: standard +0.131[0.101,0.162]; radical +0.138[0.112,0.163] -> tessellation-independent
+WARREN-COWLEY vs alpha=0: Zn-Ca,Zn-Zn,Mg-Ca,Mg-Zn all p<0.002 both comps; Ca-Ca NS in Sr2.07 (scatter)
+HEATING 300-900 K: Sr0 and Sr2.07 monotonic, no crystallisation; only these two compositions heated
+EQUIVALENCE BOUND (0 Sr, 2.74%->4.0% Ca): tensile diff -0.020 GPa CI[-0.053,+0.014]; compressive +0.022 CI[-0.024,+0.067]
+BENCHMARK Sr effect at exact Mg66Zn30: +0.05 GPa per 1% Sr (t:1.250->1.303, c:1.470->1.527) -> confirms Sr strengthening at intended composition

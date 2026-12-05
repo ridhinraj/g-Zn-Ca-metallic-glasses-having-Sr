@@ -1,0 +1,68 @@
+########################################################################
+# j02_quench.lmp -- cross-potential validation quench
+#
+# Mirrors scripts/02_quench.lmp: linear NPT cooling 1400 -> 300 K at the
+# selected rate, rolling checkpoints every 50,000 steps.
+#
+#   -var seed  1,2,3     -var rate  1 (10 K/ps) or 2 (1 K/ps)
+#   -var resumefile  configs_jang/melt_s${seed}.restart   (or a checkpoint)
+#
+# Writes : configs_jang/quench_R${rate}_s${seed}.restart
+#          runs_jang/R${rate}_s${seed}/thermo.csv   <- V-T table for Tg
+########################################################################
+
+variable rundir  string runs_jang/R${rate}_s${seed}
+shell mkdir -p ${rundir}
+log ${rundir}/quench.log
+
+variable chkfile string configs_jang/quench_R${rate}_s${seed}.chk.restart
+
+units       metal
+dimension   3
+boundary    p p p
+atom_style  atomic
+
+print "Resuming from: ${resumefile}"
+read_restart ${resumefile}
+shell "if [ '${resumefile}' != '${chkfile}.A' ] && [ '${resumefile}' != '${chkfile}.B' ]; then echo 'reset_timestep 0' > do_reset_jang.lmp; else echo '# resuming' > do_reset_jang.lmp; fi"
+include do_reset_jang.lmp
+
+pair_style  meam
+pair_coeff  * * potentials/library_jang.meam Ca Zn Mg potentials/CaZnMg.meam Mg Zn Ca
+neighbor    3.0 bin
+neigh_modify delay 0 every 1 check yes
+timestep    0.001
+
+variable T_high   equal 1400.0
+variable T_final  equal 300.0
+variable P_target equal 0.0
+
+if "${rate} == 1" then "variable rate_K_per_ps equal 10.0"
+if "${rate} == 2" then "variable rate_K_per_ps equal 1.0"
+if "${rate} == 3" then "variable rate_K_per_ps equal 0.1"
+
+variable steps_quench equal round((${T_high}-${T_final})/${rate_K_per_ps}/0.001)
+print "=== JANG QUENCH seed=${seed} R${rate} (${rate_K_per_ps} K/ps) ${steps_quench} steps ==="
+
+thermo          1000
+thermo_style    custom step temp pe ke etotal press vol density lx ly lz
+run 0 pre yes post no
+
+fix thermo_out all print 1000 &
+    "$(step) $(temp) $(pe) $(ke) $(etotal) $(press) $(vol) $(density) $(lx) $(ly) $(lz)" &
+    file ${rundir}/thermo.csv screen no append yes &
+    title "step temp pe ke etotal press vol density lx ly lz"
+
+variable dump_stride equal round(${steps_quench}/10)
+dump quench_dump all custom ${dump_stride} ${rundir}/dump.quench.lammpstrj id type x y z
+dump_modify quench_dump first yes sort id
+
+restart 50000 ${chkfile}.A ${chkfile}.B
+
+variable T_now equal temp
+fix cool all npt temp ${T_now} ${T_final} 0.5 iso ${P_target} ${P_target} 1.0
+run ${steps_quench} upto
+unfix cool
+
+write_restart configs_jang/quench_R${rate}_s${seed}.restart
+print "=== JANG QUENCH DONE seed=${seed} R${rate} ==="
