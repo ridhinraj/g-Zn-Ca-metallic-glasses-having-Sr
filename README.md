@@ -138,6 +138,13 @@ icosahedron counts, with a summary in `revision_analysis_summary.txt`.
 
 ## Citing this work
 
+Accompanying paper:
+
+> Ridhin V Raj, Shafeeque C P, Aparna Zagabathuni. *Strontium-for-calcium
+> substitution in Mg–Zn–Ca metallic glasses: strengthening correlates with
+> local chemistry, not icosahedral order.* Submitted to *Journal of
+> Non-Crystalline Solids*.
+
 See `CITATION.cff` (GitHub shows a "Cite this repository" button). Please
 cite both the accompanying paper and this repository. This repository is
 archived on Zenodo at [10.5281/zenodo.24854569](https://doi.org/10.5281/zenodo.24854569);

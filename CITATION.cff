@@ -6,6 +6,9 @@ authors:
   - family-names: Raj
     given-names: "Ridhin V"
     affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut, Calicut, Kerala 673601, India"
+  - family-names: "C P"
+    given-names: Shafeeque
+    affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut, Calicut, Kerala 673601, India"
   - family-names: Zagabathuni
     given-names: Aparna
     affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut, Calicut, Kerala 673601, India"
@@ -15,10 +18,12 @@ date-released: 2026-12-05
 doi: 10.5281/zenodo.24854569
 preferred-citation:
   type: article
-  title: "Strontium strengthens Mg–Zn–Ca metallic glasses through local chemistry rather than icosahedral order: a molecular dynamics study across two interatomic potentials"
+  title: "Strontium-for-calcium substitution in Mg–Zn–Ca metallic glasses: strengthening correlates with local chemistry, not icosahedral order"
   authors:
     - family-names: Raj
       given-names: "Ridhin V"
+    - family-names: "C P"
+      given-names: Shafeeque
     - family-names: Zagabathuni
       given-names: Aparna
   journal: "Journal of Non-Crystalline Solids"
