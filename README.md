@@ -1,8 +1,5 @@
-# Submission package — Journal of Non-Crystalline Solids
-Mg–Zn–Ca–Sr metallic glass MD study. Final numbering, 2026-12-05 (cross-potential rewrite + review response).
-
-Figures and tables are numbered in order of first citation in the text, as
-the journal requires. **This supersedes every earlier numbering.**
+Journal of Non-Crystalline Solids
+Mg–Zn–Ca–Sr metallic glass MD study. 
 
 ## Compositions
 
