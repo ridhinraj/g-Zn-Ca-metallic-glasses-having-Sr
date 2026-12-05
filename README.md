@@ -138,14 +138,12 @@ icosahedron counts, with a summary in `revision_analysis_summary.txt`.
 
 ## Citing this work
 
-If you use these data, please cite the accompanying paper (details to be
-added on publication) and this repository (Zenodo DOI to be added on
-deposit).
+See `CITATION.cff` (GitHub shows a "Cite this repository" button). Please
+cite both the accompanying paper and this repository; the paper and Zenodo
+DOIs will be filled in on publication and deposit.
 
 ## License
 
-No license is set yet, so default copyright (all rights reserved) applies
-until one is added; CC-BY-4.0 is the usual choice for data and figures. The
-Mg–Zn–Ca–Sr and Mg–Zn–Ca MEAM parameter files are redistributed from their
-original publications, cited above; please cite those works if you use the
-potentials.
+Released under [CC-BY-4.0](LICENSE). The Mg–Zn–Ca–Sr and Mg–Zn–Ca MEAM
+parameter files are redistributed from their original publications, cited
+above; please cite those works if you use the potentials.

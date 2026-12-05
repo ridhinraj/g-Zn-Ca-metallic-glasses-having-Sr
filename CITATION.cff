@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite both this repository and the associated paper."
+title: "Sr-for-Ca substitution in Mg–Zn–Ca metallic glasses: molecular-dynamics data and analysis"
+type: dataset
+authors:
+  - family-names: Raj
+    given-names: "Ridhin V"
+    affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut, Calicut, Kerala 673601, India"
+  - family-names: Zagabathuni
+    given-names: Aparna
+    affiliation: "Department of Materials Science and Engineering, National Institute of Technology Calicut, Calicut, Kerala 673601, India"
+license: CC-BY-4.0
+repository-code: "https://github.com/ridhinraj/g-Zn-Ca-metallic-glasses-having-Sr"
+date-released: 2026-12-05
+# A Zenodo DOI for this repository can be added here once the deposit is made:
+# doi: 10.5281/zenodo.XXXXXXX
+preferred-citation:
+  type: article
+  title: "Strontium strengthens Mg–Zn–Ca metallic glasses through local chemistry rather than icosahedral order: a molecular dynamics study across two interatomic potentials"
+  authors:
+    - family-names: Raj
+      given-names: "Ridhin V"
+    - family-names: Zagabathuni
+      given-names: Aparna
+  journal: "Journal of Non-Crystalline Solids"
+  year: 2026
+  # Fill in on publication:
+  # doi: 10.1016/j.jnoncrysol.XXXX.XXXXXX
+  # volume:
+  # start:  # first page
+  # end:    # last page
