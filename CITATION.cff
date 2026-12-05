@@ -12,8 +12,7 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/ridhinraj/g-Zn-Ca-metallic-glasses-having-Sr"
 date-released: 2026-12-05
-# A Zenodo DOI for this repository can be added here once the deposit is made:
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.24854569
 preferred-citation:
   type: article
   title: "Strontium strengthens Mg–Zn–Ca metallic glasses through local chemistry rather than icosahedral order: a molecular dynamics study across two interatomic potentials"

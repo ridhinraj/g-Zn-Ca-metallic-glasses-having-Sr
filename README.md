@@ -139,8 +139,9 @@ icosahedron counts, with a summary in `revision_analysis_summary.txt`.
 ## Citing this work
 
 See `CITATION.cff` (GitHub shows a "Cite this repository" button). Please
-cite both the accompanying paper and this repository; the paper and Zenodo
-DOIs will be filled in on publication and deposit.
+cite both the accompanying paper and this repository. This repository is
+archived on Zenodo at [10.5281/zenodo.24854569](https://doi.org/10.5281/zenodo.24854569);
+the paper DOI will be added on publication.
 
 ## License
 
