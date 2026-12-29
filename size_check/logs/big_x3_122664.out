@@ -1,0 +1,18 @@
+=== big_x3 (big3) start Sat Dec 12 20:45:42 IST 2026
+--- replicate+melt Sat Dec 12 20:45:42 IST 2026
+--- quench attempt 1 from configs/xbig3/seed1/melt.restart Mon Dec 14 13:25:44 IST 2026
+--- relax Tue Dec 22 03:24:09 IST 2026
+--- tensile Wed Dec 23 05:59:21 IST 2026
+--- compression Fri Dec 25 11:50:59 IST 2026
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 19 PID 213014 RUNNING AT compute31
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 15 PID 17486 RUNNING AT compute12
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================

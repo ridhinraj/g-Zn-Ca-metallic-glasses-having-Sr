@@ -1,0 +1,33 @@
+quantity,contrast,estimate,ci_lo,ci_hi,p
+peak_tensile,Sr2.07 control - Sr0 control,0.10711,0.086514,0.1277,1.4439e-05
+peak_tensile,Sr vs Ca labels on Sr2.07 structure,0.29596,0.27537,0.31656,3.5236e-08
+peak_tensile,Sr vs Ca labels on Sr0 structure,-0.1399,-0.16049,-0.1193,3.0241e-06
+peak_tensile,"Sr2.07 vs Sr0 structure, Sr labels",0.247,0.22641,0.2676,1.037e-07
+peak_tensile,"Sr2.07 vs Sr0 structure, Ca labels",-0.18886,-0.20945,-0.16826,5.1244e-07
+peak_tensile,chemistry main effect,0.078033,0.063472,0.092595,1.2135e-05
+peak_tensile,packing main effect,0.029074,0.014512,0.043635,0.0027507
+peak_tensile,chemistry x packing interaction,0.21793,0.20337,0.23249,2.766e-08
+E_tensile,Sr2.07 control - Sr0 control,1.3539,-0.71742,3.4252,0.16085
+E_tensile,Sr vs Ca labels on Sr2.07 structure,5.6102,3.5389,7.6815,0.00056884
+E_tensile,Sr vs Ca labels on Sr0 structure,-2.6858,-4.7571,-0.61449,0.01925
+E_tensile,"Sr2.07 vs Sr0 structure, Sr labels",4.0397,1.9684,6.111,0.0030874
+E_tensile,"Sr2.07 vs Sr0 structure, Ca labels",-4.2563,-6.3276,-2.185,0.0023848
+E_tensile,chemistry main effect,1.4622,-0.0024421,2.9268,0.050278
+E_tensile,packing main effect,-0.1083,-1.5729,1.3563,0.86237
+E_tensile,chemistry x packing interaction,4.148,2.6834,5.6126,0.00044723
+peak_comp,Sr2.07 control - Sr0 control,0.1493,0.08861,0.20999,0.00094818
+peak_comp,Sr vs Ca labels on Sr2.07 structure,0.3687,0.30801,0.42939,5.8296e-06
+peak_comp,Sr vs Ca labels on Sr0 structure,-0.16325,-0.22394,-0.10256,0.00059017
+peak_comp,"Sr2.07 vs Sr0 structure, Sr labels",0.31255,0.25186,0.37324,1.529e-05
+peak_comp,"Sr2.07 vs Sr0 structure, Ca labels",-0.2194,-0.28009,-0.15871,0.00011601
+peak_comp,chemistry main effect,0.10272,0.059811,0.14564,0.0010939
+peak_comp,packing main effect,0.046574,0.0036605,0.089487,0.037743
+peak_comp,chemistry x packing interaction,0.26598,0.22306,0.30889,5.1846e-06
+E_comp,Sr2.07 control - Sr0 control,2.9883,1.8634,4.1132,0.00063115
+E_comp,Sr vs Ca labels on Sr2.07 structure,5.7281,4.6031,6.853,1.633e-05
+E_comp,Sr vs Ca labels on Sr0 structure,-1.7674,-2.8923,-0.64252,0.0085139
+E_comp,"Sr2.07 vs Sr0 structure, Sr labels",4.7557,3.6308,5.8806,4.7727e-05
+E_comp,"Sr2.07 vs Sr0 structure, Ca labels",-2.7398,-3.8647,-1.6149,0.00099928
+E_comp,chemistry main effect,1.9803,1.1849,2.7757,0.00089046
+E_comp,packing main effect,1.008,0.21253,1.8034,0.021098
+E_comp,chemistry x packing interaction,3.7477,2.9523,4.5432,2.5599e-05

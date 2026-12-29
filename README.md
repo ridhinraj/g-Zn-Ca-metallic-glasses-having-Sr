@@ -11,7 +11,11 @@ feature controls the change, and which of those findings survive a change of
 interatomic potential. The short answer: strontium raises strength and
 modulus by 6–8%, far less than thermal history does; the gain tracks the
 number of strontium and calcium neighbours around each atom rather than any
-icosahedral-cluster population; and across two independently fitted
+icosahedral-cluster population; exchanging Sr and Ca labels in a relaxed
+glass leaves it weaker than both parent glasses, by 15–20% against the parent
+of its composition, so the gain needs Sr in the
+local environment it formed during the quench; an eightfold larger box
+reproduces the strength and the Sr gain; and across two independently fitted
 potentials the mechanical response and the chemical-neighbour effect
 reproduce, while the icosahedral statistics do not.
 
@@ -26,16 +30,23 @@ reproduce, while the icosahedral statistics do not.
 - The strontium-free glass is repeated with a second Mg–Zn–Ca potential
   (Jang, Seol & Lee, *Calphad* 67 (2019) 101674) under the identical
   protocol, to test which results depend on the parameter set.
+- Finite-size check: one 442,368-atom glass (8× the standard box) of Sr0 and
+  Sr2.07 at 1 K/ps, deformed in tension and compression (`size_check/`).
+- Chemical-swap test: Sr ↔ Ca labels exchanged in relaxed 1 K/ps glasses of
+  Sr0 and Sr2.07 without moving any atom, with unmodified controls, three
+  seeds each, relaxed 50 ps and deformed (`swap_test/`).
 
 ## Repository layout
 
 ```
-figures/            Figs 1–12 (.pdf vector + .png), and FigS1 (supplementary)
+figures/            Figs 1–13 and Figs S1–S2 (.pdf vector + .png)
 tables/             source data for every figure and table (CSV, one .npz)
 scripts/            Python used to produce the figures and tables
 cross_potential/    the second-potential (Jang) test: inputs, logs, curves, data
 revision_analyses/  additional statistical analyses and their summary
-ovito/              per-atom dumps and the OVITO render script for Figs 1 / S1
+ovito/              per-atom dumps and the OVITO render script for the atomistic renders
+size_check/         442,368-atom runs: curves, LAMMPS logs, thermo; small-box curves they are compared with
+swap_test/          Sr/Ca label-swap runs: relabel + relax logs, thermo, tension and compression curves
 highlights.txt      the paper's highlights
 ```
 
@@ -72,12 +83,18 @@ against the measured Sr content of Table 1.
 | 8  | `Fig8_strain_maps`        | local strain fields |
 | 9  | `Fig9_localization`       | strain localisation and strength |
 | 10 | `Fig10_neighbour_effects` | neighbour-resolved strain and stress |
-| 11 | `Fig11_cross_potential`   | the two potentials compared on the Sr-free glass |
-| 12 | `Fig12_strain_rate`       | strain-rate dependence |
+| 11 | `Fig11_swap_test`         | chemical-swap test: strength, icosahedra |
+| 12 | `Fig12_cross_potential`   | the two potentials compared on the Sr-free glass |
+| 13 | `Fig13_strain_rate`       | strain-rate dependence |
+| S1 | `FigS1_size_check`        | stress–strain curves, 442,368 vs 55,296 atoms |
+| S2 | `FigS2_large_box_strain`  | local-strain maps of the 442,368-atom glasses |
 
-Each figure is provided as a vector `.pdf` and a raster `.png`. `FigS1` is a
-supplementary atomistic render. Source data for every panel is in `tables/`;
-Tables 1–6 in the paper are built from the same files.
+Each figure is provided as a vector `.pdf` and a raster `.png`.
+`Extra_atomistic_render` is an atomistic render that the paper does not use.
+Source data for every panel is in `tables/`; Tables 1–6 in the paper and
+Tables S1–S3 of the Supplementary data are built from the same files. In an
+earlier version of this repository the cross-potential and strain-rate
+figures were numbered 11 and 12; they are now 12 and 13.
 
 ## Reproducing the analysis
 
@@ -113,6 +130,16 @@ cross-potential quantities are rebuilt by `scripts/xpot_compare.py` and
   structure for R1 s1–s3 and R2 s1–s2. Values based on a single seed are
   marked in Table 5. `cross_potential/` holds the LAMMPS inputs, logs, curves
   and the derived quantities.
+
+- **Finite-size check:** the large boxes were quenched from 1000 K (not
+  1400 K) to fit the 14-day queue limit; the cooling rate through T_g is the
+  same. Large-box compression stopped at 15.7% (Sr0) and 12.4% (Sr2.07)
+  strain, so compressive flow stress is not available for them. Small-box
+  Sr0 seed 2 curves are not in the comparison set (two Sr0 seeds).
+- **Swap test:** `k0`/`k3` are the Sr0/Sr2.07 controls, `c2s` the Sr0
+  structure with Ca→Sr (count matched to the Sr2.07 seed), `s2c` the
+  Sr2.07 structure with Sr→Ca. The swapped glasses sit 6.2–6.5 meV/atom
+  above the control of the same composition.
 
 ## Statistics
 

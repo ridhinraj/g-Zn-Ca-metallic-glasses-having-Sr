@@ -1,5 +1,5 @@
 Sr-for-Ca substitution raises glass strength by 6–8% in 63 MD simulations
 Ca-neighbour effect on local strain reproduces under a second MEAM potential
 Full icosahedra differ sixteen-fold between two potentials for one alloy
-Icosahedral stiffening appears under one potential and not the other
+Swapping Sr and Ca labels in place weakens both glasses by 15–20%
 Each Sr neighbour lowers local strain by 12%; Sr is twice as dispersed as chance
