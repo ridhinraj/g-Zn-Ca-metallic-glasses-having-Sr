@@ -1,0 +1,9 @@
+mode,glass,strain_pct,mean_eta,contrast_C
+tensile,Sr0,10,0.1481,0.1882
+tensile,Sr0,20,0.2761,0.1700
+comp,Sr0,10,0.1619,0.1829
+comp,Sr0,12,0.1929,0.1780
+tensile,Sr2.07,10,0.1458,0.1919
+tensile,Sr2.07,20,0.2741,0.1777
+comp,Sr2.07,10,0.1607,0.1890
+comp,Sr2.07,12,0.1918,0.1857

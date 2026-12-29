@@ -1,0 +1,12 @@
+=== big_x0 (big0) start Sat Dec 12 20:46:08 IST 2026
+--- replicate+melt Sat Dec 12 20:46:09 IST 2026
+--- quench attempt 1 from configs/xbig0/seed1/melt.restart Mon Dec 14 09:22:53 IST 2026
+--- relax Mon Dec 21 18:37:58 IST 2026
+--- tensile Tue Dec 22 21:06:28 IST 2026
+--- compression Fri Dec 25 02:38:58 IST 2026
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   RANK 14 PID 171041 RUNNING AT compute12
+=   KILLED BY SIGNAL: 15 (Terminated)
+===================================================================================
